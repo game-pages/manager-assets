@@ -1,0 +1,59 @@
+{
+  "buildId": "fg64-5f6deaff39d1",
+  "release": "20261202-fg64-r2",
+  "dataRawBytes": 428195541,
+  "dataRawSha256": "b56132c6c57a2907ff34bd3d9848890833186d92c4310ee34a6197bb18d4670c",
+  "wasmRawBytes": 79758491,
+  "wasmBrBytes": 10712177,
+  "frameworkRawBytes": 493875,
+  "parts": [
+    {
+      "file": "manager.data.part00.br",
+      "route": "Build/manager.data.part00",
+      "rawBytes": 75497472,
+      "brBytes": 55613723,
+      "rawSha256": "c3e0f17b56aba7611f3239291209ed7b3332343fd2641c50559a9b41b28e0115",
+      "brSha256": "e10471feda5dc78cf2e6a77a16a95949098ffb6bd32f319da34e17bebac26057"
+    },
+    {
+      "file": "manager.data.part01.br",
+      "route": "Build/manager.data.part01",
+      "rawBytes": 75497472,
+      "brBytes": 57047316,
+      "rawSha256": "a21791bb81ff3a71191af1e932342adea38435cc375b5935b393a661b0dcba29",
+      "brSha256": "d2734598fd608619ba75aeda2c7019de3726770ff4d42e0e19691fda566fca2d"
+    },
+    {
+      "file": "manager.data.part02.br",
+      "route": "Build/manager.data.part02",
+      "rawBytes": 75497472,
+      "brBytes": 56336579,
+      "rawSha256": "f03f735a9db00e774afce43baa0db0baf3108ff4d3e8b8d5fd93e249130eb7cd",
+      "brSha256": "377d474fa65dde9bb2c29658020cfb8a665705bf232b4764b9393c8459e19347"
+    },
+    {
+      "file": "manager.data.part03.br",
+      "route": "Build/manager.data.part03",
+      "rawBytes": 75497472,
+      "brBytes": 66274681,
+      "rawSha256": "5c2f30c498f02621008a4b611ca8e490ce8595b2757da206b7d05aba45049eef",
+      "brSha256": "53c9ca3273b43529fd4ebfd68594a875d97e86fa4e8e7e869baa543fa9c633df"
+    },
+    {
+      "file": "manager.data.part04.br",
+      "route": "Build/manager.data.part04",
+      "rawBytes": 75497472,
+      "brBytes": 73354101,
+      "rawSha256": "0025ff21ff35aae8cf8a2cbaae1d0bfe6630be8e685f04cde8a5d7069eeb146b",
+      "brSha256": "30730088b49d336233ad5c949e664762d1437424fa992d639803b83e09c7bab6"
+    },
+    {
+      "file": "manager.data.part05.br",
+      "route": "Build/manager.data.part05",
+      "rawBytes": 50708181,
+      "brBytes": 40635553,
+      "rawSha256": "2fe75811a7a1c44f5ec6a6013365633971f65533ed19809531abc56d922921d4",
+      "brSha256": "edf392246956e922465f347328c0f7fae8b42484592c53bfa5a8262f8c2cd1af"
+    }
+  ]
+}
